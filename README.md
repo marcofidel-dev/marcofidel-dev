@@ -1,16 +1,20 @@
-## Hi there 👋
+# Marco Fidel Chamarravi - Backend Developer (Java)
 
-<!--
-**marcofidel-dev/marcofidel-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👋 About Me
+Software Engineering student focused on backend development with Java.
+Currently strengthening programming fundamentals through personal projects.
 
-Here are some ideas to get you started:
+## Technologies
+- Java 
+- Object-Oriented Programming
+- Git & GitHub
+- Basic SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Chess game in pure Java (in progress)
+- Currency converter (Java)
+
+## Goals
+- Improve backend development skills
+- Build solid and well-document projects
+- Prepare for junior backend opportunities
